@@ -1,0 +1,123 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+      }
+        .story-section {
+    padding: 5rem 0;
+    background-color: white;
+}
+.team img {
+    max-width: 400px;
+
+}
+
+.story-section {
+   display: flex;
+    background-color: white;
+}
+
+.story-grid {
+     display: flex;
+    gap: 4rem;
+    align-items: center;
+}
+
+.story-content h2 {
+    color: #2c5530;
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+    padding-left: 30px;
+}
+
+.story-content p {
+    margin-bottom: 1.5rem;
+    font-size: 1em;
+    color: #555;
+    padding-left: 30px;
+}
+
+.founder-quote {
+    background-color: #f8f9fa;
+    padding: 2rem;
+    max-width: 500px;
+    width: 100%;
+    border-left: 4px solid #4caf50;
+    line-height: 30px;
+    font-size: 1.1rem;
+    
+}
+
+.ourteam {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+.team {
+     display: flex;
+    flex-direction: row;
+    gap: 5rem;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+}
+.teamstory {
+    margin-top: 30px;
+    width: 100%;
+    height: auto;
+    line-height: 40px;
+    background-color: #f8f9fa;
+    box-shadow: 5px 8px 13px rgba(0,0,0,0.1);
+    border-radius: 5px;
+    padding: 20px;
+    border-left: 4px solid #4caf50;
+}
+.teamimg img{
+    border: 1 solid beige;
+    border-radius: 13px;
+    height: 400px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 5px 8px 11px rgba(20, 20, 20, 0.1);
+    
+}
+video {
+     width: 100%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 10px;
+}
+
+       @media (max-width: 1280px) {
+
+    .story-grid {
+        gap: 2rem;
+    }
+
+    .teamimg img{
+        max-width: 500px;
+    }
+}
+@media (max-width: 1024px) {
+
+
+    .story-grid {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .teamimg img{
+        max-width: 100%;
+    }
+    .ourteam {
+         flex-direction: column;
+        text-align: center;
+    }
+    .team {
+         flex-direction: column;
+        text-align: center;
+    }
+}
